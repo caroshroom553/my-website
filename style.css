@@ -1,0 +1,35 @@
+body{
+    background-color: #F0F8FF;
+    font-family: Courier New;
+    padding: 30px;
+    border: 8px inset #003262;
+    margin: 10px;
+}
+
+#headline{color: #003262;}
+h1{
+    font-size: 48px;
+}
+.by{
+    color: #76ABDF;
+    font-size: 13px;
+}
+
+main{
+    color: #003262;
+}
+
+.quote{
+    display: flex;
+    gap: 20px;
+    font-family: fantasy;
+    color: #76ABDF;
+    align-items: center;
+}
+blockquote{
+    padding: 20px;
+    border: 2px inset #003262;
+    margin: 20px;
+}
+
+.bold{font-weight: bold;}
