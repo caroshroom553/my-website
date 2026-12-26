@@ -1,6 +1,7 @@
 body{
     background-color: #F0F8FF;
     font-family: Courier New;
+    font-size: 15px;
     padding: 30px;
     border: 8px inset #003262;
     margin: 10px;
@@ -22,8 +23,8 @@ main{
 .quote{
     display: flex;
     gap: 20px;
-    font-family: fantasy;
-    color: #76ABDF;
+    font-family: Courier New;
+    color: #003262;
     align-items: center;
 }
 blockquote{
